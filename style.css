@@ -1,13 +1,14 @@
 :root {
-  --bg-page: #F6F9F4;
-  --bg-alt: #EDF3EA;
+  --bg-page: #FFFFFF;
+  --bg-alt: #FFFBF5;
   --surface: #FFFFFF;
-  --text-primary: #3A2B22;
-  --text-muted: #5F665E;
-  --accent: #2D5A3D;
-  --accent-hover: #234730;
-  --switcher-bg: #1E3526;
-  --border-subtle: rgba(58, 43, 34, 0.08);
+  --text-primary: #231715;
+  --text-muted: #5A4A46;
+  --accent: #6E1B24;
+  --accent-hover: #4E1219;
+  --gold: #D99B26;
+  --switcher-bg: #4E1219;
+  --border-subtle: #EFE3D5;
 }
 
 * {
@@ -25,7 +26,7 @@ body {
 
 h1, h2, h3 {
   font-family: 'Georgia', 'Times New Roman', serif;
-  color: var(--text-primary);
+  color: var(--accent);
   line-height: 1.25;
 }
 
@@ -38,7 +39,7 @@ h1, h2, h3 {
 /* Switcher Bar */
 .switcher-bar {
   background-color: var(--switcher-bg);
-  color: #E7EFE9;
+  color: #FFFBF5;
   font-size: 0.875rem;
   padding: 10px 24px;
 }
@@ -56,7 +57,7 @@ h1, h2, h3 {
 .switcher-label {
   font-weight: 600;
   letter-spacing: 0.02em;
-  color: #C7D8CC;
+  color: #F3DFC1;
 }
 
 .switcher-links {
@@ -66,7 +67,7 @@ h1, h2, h3 {
 }
 
 .switcher-link {
-  color: #E7EFE9;
+  color: #FFFBF5;
   text-decoration: none;
   padding: 4px 14px;
   border-radius: 999px;
@@ -74,13 +75,15 @@ h1, h2, h3 {
 }
 
 .switcher-link:hover {
-  background-color: rgba(255, 255, 255, 0.12);
+  background-color: rgba(217, 155, 38, 0.22);
+  color: #FFFFFF;
 }
 
 .switcher-link.active {
   background-color: var(--accent);
   color: #FFFFFF;
   font-weight: 600;
+  border-bottom: 3px solid var(--gold);
 }
 
 /* Header */
@@ -100,7 +103,7 @@ h1, h2, h3 {
 
 .brand h1 {
   font-size: 1.85rem;
-  color: var(--text-primary);
+  color: var(--accent);
 }
 
 .subtitle {
@@ -129,7 +132,7 @@ h1, h2, h3 {
 .hero {
   padding: 84px 0;
   text-align: center;
-  background: linear-gradient(180deg, #FFFFFF 0%, var(--bg-page) 100%);
+  background: linear-gradient(180deg, #FFFFFF 0%, var(--bg-alt) 100%);
 }
 
 .hero h2 {
@@ -162,7 +165,7 @@ h1, h2, h3 {
 
 .btn:hover {
   transform: translateY(-2px);
-  box-shadow: 0 6px 16px rgba(45, 90, 61, 0.18);
+  box-shadow: 0 6px 16px rgba(110, 27, 36, 0.22);
 }
 
 .btn-primary {
@@ -209,16 +212,17 @@ h1, h2, h3 {
 
 .card {
   background-color: var(--surface);
-  border: none;
+  border: 1px solid var(--border-subtle);
   border-radius: 20px;
   padding: 28px;
-  box-shadow: 0 8px 24px rgba(58, 43, 34, 0.06);
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: 0 8px 24px rgba(110, 27, 36, 0.06);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
 }
 
 .card:hover {
   transform: translateY(-3px);
-  box-shadow: 0 12px 28px rgba(58, 43, 34, 0.09);
+  border-color: var(--gold);
+  box-shadow: 0 12px 28px rgba(110, 27, 36, 0.1);
 }
 
 .card h3 {
@@ -246,9 +250,10 @@ h1, h2, h3 {
 /* Visit */
 .visit-card {
   background-color: var(--surface);
+  border: 1px solid var(--border-subtle);
   border-radius: 20px;
   padding: 32px;
-  box-shadow: 0 8px 24px rgba(58, 43, 34, 0.06);
+  box-shadow: 0 8px 24px rgba(110, 27, 36, 0.06);
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
   gap: 24px;
@@ -277,7 +282,7 @@ h1, h2, h3 {
 /* Footer */
 .site-footer {
   background-color: var(--switcher-bg);
-  color: #DCE7DF;
+  color: #F5E6D3;
   text-align: center;
   padding: 28px 0;
   font-size: 0.92rem;
@@ -294,7 +299,7 @@ h1, h2, h3 {
 }
 
 .footer-link:hover {
-  color: #C7D8CC;
+  color: var(--gold);
 }
 
 @media (max-width: 640px) {
